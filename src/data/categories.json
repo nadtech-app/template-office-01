@@ -1,0 +1,303 @@
+{
+ "filters": {
+  "categories": [
+   {
+    "label": "Máy hủy tài liệu",
+    "href": "/may-huy-tai-lieu-562p.html"
+   },
+   {
+    "label": "Máy đếm tiền",
+    "href": "/may-dem-tien-563p.html"
+   },
+   {
+    "label": "Máy đóng sách",
+    "href": "/may-dong-sach-564p.html"
+   },
+   {
+    "label": "Bảng Flipchart",
+    "href": "/bang-flipchart-565p.html"
+   }
+  ],
+  "prices": [
+   {
+    "label": "Tất cả",
+    "from": 0,
+    "to": 0
+   },
+   {
+    "label": "Dưới 2 triệu",
+    "from": 0,
+    "to": 2000000
+   },
+   {
+    "label": "Từ 2 triệu - 5 triệu",
+    "from": 2000000,
+    "to": 5000000
+   },
+   {
+    "label": "Từ 5 triệu - 10 triệu",
+    "from": 5000000,
+    "to": 10000000
+   },
+   {
+    "label": "Từ 10 triệu - 20 triệu",
+    "from": 10000000,
+    "to": 20000000
+   },
+   {
+    "label": "Từ 20 triệu - 50 triệu",
+    "from": 20000000,
+    "to": 50000000
+   },
+   {
+    "label": "Trên 50 triệu",
+    "from": 50000000,
+    "to": 0
+   }
+  ],
+  "sorts": [
+   "Mới nhất",
+   "Giá: Tăng dần",
+   "Giá: Giảm dần",
+   "Tên sản phẩm: A đến Z",
+   "Tên sản phẩm: Z đến A"
+  ]
+ },
+ "list": [
+  {
+   "slug": "bang-flipchart-565p.html",
+   "title": "Bảng Flipchart",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Bảng Flipchart",
+     "href": "/bang-flipchart-565p.html"
+    }
+   ],
+   "items": [
+    {
+     "title": "Bảng Flipchart Silicon FB-55",
+     "href": "/bang-flipchart-silicon-fb-55-221.html",
+     "image": "/images/bang-flipchart-silicon-fb-55-2618j25x4.webp",
+     "price": 2171000,
+     "oldPrice": null,
+     "badge": null,
+     "badgeType": null
+    },
+    {
+     "title": "Bảng Flipchart Silicon chân chữ U FB66 (70x100)",
+     "href": "/bang-flipchart-silicon-chan-chu-u-fb66-70x100-220.html",
+     "image": "/images/bang-flipchart-silicon-chan-chu-u-fb66-70x100-2611j25x4.webp",
+     "price": 2028000,
+     "oldPrice": null,
+     "badge": "NEW",
+     "badgeType": "new"
+    },
+    {
+     "title": "Bảng Flipchart Silicon GFC-555",
+     "href": "/bang-flipchart-silicon-gfc-555-219.html",
+     "image": "/images/bang-flipchart-silicon-gfc-555-2609j25x4.webp",
+     "price": 2405000,
+     "oldPrice": null,
+     "badge": null,
+     "badgeType": null
+    },
+    {
+     "title": "Bảng Flipchart Silicon 3 chân FB33 (60x90)",
+     "href": "/bang-flipchart-silicon-3-chan-fb33-60x90-218.html",
+     "image": "/images/bang-flipchart-silicon-3-chan-fb33-60x90-2597j25x4.webp",
+     "price": 1573000,
+     "oldPrice": null,
+     "badge": null,
+     "badgeType": null
+    }
+   ]
+  },
+  {
+   "slug": "may-dem-tien-563p.html",
+   "title": "Máy đếm tiền",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Máy đếm tiền",
+     "href": "/may-dem-tien-563p.html"
+    }
+   ],
+   "items": [
+    {
+     "title": "Máy đếm tiền thông minh phát hiện tiền siêu giả Silicon MC-8800",
+     "href": "/may-dem-tien-thong-minh-phat-hien-tien-sieu-gia-silicon-mc-8800-213.html",
+     "image": "/images/may-dem-tien-thong-minh-phat-hien-tien-sieu-gia-silicon-mc-8800-2576j25x4.webp",
+     "price": 9347000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    },
+    {
+     "title": "Máy Đếm Tiền Silicon MC-2400",
+     "href": "/may-dem-tien-silicon-mc-2400-212.html",
+     "image": "/images/may-dem-tien-silicon-mc-2400-2561j25x4.webp",
+     "price": 2067000,
+     "oldPrice": null,
+     "badge": "NEW",
+     "badgeType": "new"
+    },
+    {
+     "title": "Máy đếm tiền Silicon MC-9900N, thế hệ 2018",
+     "href": "/may-dem-tien-silicon-mc-9900n-the-he-2018-211.html",
+     "image": "/images/may-dem-tien-silicon-mc-9900n-the-he-2018-2557j25x4.webp",
+     "price": 7787000,
+     "oldPrice": null,
+     "badge": "NEW",
+     "badgeType": "new"
+    },
+    {
+     "title": "Máy đếm siêu giả và phân loại tiền 2 ngăn Silicon MC-8PLUS",
+     "href": "/may-dem-sieu-gia-va-phan-loai-tien-2-ngan-silicon-mc-8plus-210.html",
+     "image": "/images/may-dem-sieu-gia-va-phan-loai-tien-2-ngan-silicon-mc-8plus-2553j25x4.webp",
+     "price": 28470000,
+     "oldPrice": 34200000,
+     "badge": "-16%",
+     "badgeType": "discount"
+    },
+    {
+     "title": "Máy đếm tiền thông minh thế hệ mới Silicon MC-8PLUS (COMBO)",
+     "href": "/may-dem-tien-thong-minh-the-he-moi-silicon-mc-8plus-combo-209.html",
+     "image": "/images/may-dem-tien-thong-minh-the-he-moi-silicon-mc-8plus-combo-2549j25x4.webp",
+     "price": 29770000,
+     "oldPrice": null,
+     "badge": null,
+     "badgeType": null
+    }
+   ]
+  },
+  {
+   "slug": "may-dong-sach-564p.html",
+   "title": "Máy đóng sách",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Máy đóng sách",
+     "href": "/may-dong-sach-564p.html"
+    }
+   ],
+   "items": [
+    {
+     "title": "Máy đóng sách Silicon BM-CB221",
+     "href": "/may-dong-sach-silicon-bm-cb221-217.html",
+     "image": "/images/may-dong-sach-silicon-bm-cb221-2592j25x4.webp",
+     "price": 2223000,
+     "oldPrice": null,
+     "badge": null,
+     "badgeType": null
+    },
+    {
+     "title": "Máy đóng sách gáy xoắn cuộn Silicon BM-PC2000BA",
+     "href": "/may-dong-sach-gay-xoan-cuon-silicon-bm-pc2000ba-216.html",
+     "image": "/images/may-dong-sach-gay-xoan-cuon-silicon-bm-pc2000ba-2586j25x4.webp",
+     "price": 12805000,
+     "oldPrice": null,
+     "badge": null,
+     "badgeType": null
+    },
+    {
+     "title": "Máy đóng sách Silicon BM-21H",
+     "href": "/may-dong-sach-silicon-bm-21h-215.html",
+     "image": "/images/may-dong-sach-silicon-bm-21h-2581j25x4.webp",
+     "price": 2704000,
+     "oldPrice": null,
+     "badge": null,
+     "badgeType": null
+    },
+    {
+     "title": "Máy đóng sách gáy nhựa Silicon BM-CB2100",
+     "href": "/may-dong-sach-gay-nhua-silicon-bm-cb2100-214.html",
+     "image": "/images/may-dong-sach-gay-nhua-silicon-bm-cb2100-2579j25x4.webp",
+     "price": 3796000,
+     "oldPrice": null,
+     "badge": null,
+     "badgeType": null
+    }
+   ]
+  },
+  {
+   "slug": "may-huy-tai-lieu-562p.html",
+   "title": "Máy hủy tài liệu",
+   "crumbs": [
+    {
+     "label": "Trang chủ",
+     "href": "/"
+    },
+    {
+     "label": "Máy hủy tài liệu",
+     "href": "/may-huy-tai-lieu-562p.html"
+    }
+   ],
+   "items": [
+    {
+     "title": "Máy hủy tài liệu công nghiệp Silicon PS-2500C",
+     "href": "/may-huy-tai-lieu-cong-nghiep-silicon-ps-2500c-208.html",
+     "image": "/images/may-huy-tai-lieu-cong-nghiep-silicon-ps-2500c-2546j25x4.webp",
+     "price": 53443000,
+     "oldPrice": 58499000,
+     "badge": "-8%",
+     "badgeType": "discount"
+    },
+    {
+     "title": "Máy hủy thẻ nhựa, lá bài, thẻ bài, voucher chuyên dụng Silicon PS-5800C",
+     "href": "/may-huy-the-nhua-la-bai-the-bai-voucher-chuyen-dung-silicon-ps-5800c-207.html",
+     "image": "/images/may-huy-the-nhua-la-bai-the-bai-voucher-chuyen-dung-silicon-ps-5800c-2542j25x4.webp",
+     "price": 167115000,
+     "oldPrice": null,
+     "badge": null,
+     "badgeType": null
+    },
+    {
+     "title": "Máy hủy tài liệu Silicon PS-630C",
+     "href": "/may-huy-tai-lieu-silicon-ps-630c-206.html",
+     "image": "/images/may-huy-tai-lieu-silicon-ps-630c-2539j25x4.webp",
+     "price": 5369000,
+     "oldPrice": null,
+     "badge": null,
+     "badgeType": null
+    },
+    {
+     "title": "Máy hủy tài liệu Silicon PS-200C",
+     "href": "/may-huy-tai-lieu-silicon-ps-200c-205.html",
+     "image": "/images/may-huy-tai-lieu-silicon-ps-200c-2528j25x4.webp",
+     "price": 3068000,
+     "oldPrice": null,
+     "badge": null,
+     "badgeType": null
+    },
+    {
+     "title": "Máy hủy tài liệu Silicon PS-2200C",
+     "href": "/may-huy-tai-lieu-silicon-ps-2200c-204.html",
+     "image": "/images/may-huy-tai-lieu-silicon-ps-2200c-2520j25x4.webp",
+     "price": 6123000,
+     "oldPrice": null,
+     "badge": "HOT",
+     "badgeType": "new"
+    },
+    {
+     "title": "Máy hủy tài liệu Silicon PS-8900C",
+     "href": "/may-huy-tai-lieu-silicon-ps-8900c-203.html",
+     "image": "/images/may-huy-tai-lieu-silicon-ps-8900c-2514j25x4.webp",
+     "price": 11375000,
+     "oldPrice": 14900000,
+     "badge": "-23%",
+     "badgeType": "discount"
+    }
+   ]
+  }
+ ]
+}

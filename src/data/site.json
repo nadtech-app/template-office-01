@@ -1,0 +1,104 @@
+{
+ "name": "BuffGreen",
+ "logo": "/images/logo-2482j25.webp",
+ "favicon": "/images/favicon-2481j25.webp",
+ "menu": [
+  {
+   "label": "Giới thiệu",
+   "href": "/gioi-thieu-558c.html"
+  },
+  {
+   "label": "Máy hủy tài liệu",
+   "href": "/may-huy-tai-lieu-562p.html"
+  },
+  {
+   "label": "Máy đếm tiền",
+   "href": "/may-dem-tien-563p.html"
+  },
+  {
+   "label": "Máy đóng sách",
+   "href": "/may-dong-sach-564p.html"
+  },
+  {
+   "label": "Bảng Flipchart",
+   "href": "/bang-flipchart-565p.html"
+  },
+  {
+   "label": "Tin tức",
+   "href": "/tin-tuc.html"
+  },
+  {
+   "label": "Liên hệ",
+   "href": "/lien-he.html"
+  }
+ ],
+ "searchSuggestions": [
+  "Máy đếm tiền",
+  "Máy hủy giấy",
+  "Máy hủy tài liệu công nghiệp",
+  "Máy hủy giấy văn phòng"
+ ],
+ "contact": {
+  "phone": "0859571638",
+  "phoneDisplay": "0859.571.638",
+  "email": "nad.duyna@gmail.com",
+  "zalo": "https://zalo.me/0859571638",
+  "facebook": "https://www.facebook.com/Saccapabha",
+  "messenger": "https://m.me/Saccapabha",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=10.8760099%2C106.6060001",
+  "mapEmbed": "https://maps.google.com/maps?q=10.8760099,106.6060001&z=15&output=embed",
+  "address": "Xem vị trí trên Google Maps"
+ },
+ "footer": {
+  "about": "BuffGreen phân phối các dòng máy hủy tài liệu công nghiệp giá tốt và bền bỉ nhất hiện nay.",
+  "columns": [
+   {
+    "title": "Về chúng tôi",
+    "links": [
+     {
+      "label": "Giới thiệu",
+      "href": "/gioi-thieu-558c.html"
+     },
+     {
+      "label": "Liên hệ",
+      "href": "/lien-he.html"
+     },
+     {
+      "label": "Điều khoản sử dụng",
+      "href": "/lien-he.html"
+     },
+     {
+      "label": "Chính sách bảo mật",
+      "href": "/lien-he.html"
+     }
+    ]
+   },
+   {
+    "title": "Hỗ trợ",
+    "links": [
+     {
+      "label": "Hướng dẫn mua hàng",
+      "href": "/lien-he.html"
+     },
+     {
+      "label": "Hướng dẫn thanh toán",
+      "href": "/lien-he.html"
+     },
+     {
+      "label": "Hướng dẫn giao hàng",
+      "href": "/lien-he.html"
+     },
+     {
+      "label": "Hướng dẫn đổi trả",
+      "href": "/lien-he.html"
+     }
+    ]
+   }
+  ],
+  "badge": "/images/logo-da-thong-bao-bo-cong-thuong-18j1.webp"
+ },
+ "hours": [
+  "Thứ 2 - Thứ 7: 8:00 - 17:30",
+  "Chủ nhật: 8:00 - 12:00"
+ ]
+}
