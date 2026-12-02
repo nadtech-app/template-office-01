@@ -4,9 +4,7 @@ import { site } from "@/lib/data";
 
 const c = site.contact;
 const fb = (
-  <svg viewBox="0 0 320 512" className="size-[14px] fill-current" aria-hidden>
-    <path d="M279 288l14-93h-89v-60c0-25 13-50 53-50h40V6S260 0 225 0c-73 0-121 44-121 125v70H23v93h81v224h100V288z" />
-  </svg>
+  <i className="fa-brands fa-facebook-f size-[14px] fill-current" aria-hidden="true" />
 );
 
 export const socials = [
